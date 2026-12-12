@@ -19,3 +19,7 @@ git clone https://github.com/pumpkin-MR/AI.git
 | `code/` | 练习代码 |
 
 目前仓库刚建好，内容会陆续补进来。
+
+## 更新记录
+
+- 2026-12-12：由 `test-pr-branch` 添加此行，用于验证 PR 创建与变更统计链路。
